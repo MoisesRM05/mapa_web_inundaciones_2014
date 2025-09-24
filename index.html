@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Web SIG</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="map-title">Afectaciones de inundación en Bolivia en el año 2014</div>
+    <div id="map"></div>
+
+    <!-- Ventana flotante para la tabla -->
+    <div id="dialog-window" class="draggable">
+        <div class="dialog-header">Estadísticas de Inundaciones</div>
+        <div id="table-container">
+            <table id="data-table">
+                <thead>
+                    <tr>
+                        <th>Municipio</th>
+                        <th>Provincia</th>
+                        <th>Área Afectada (ha)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Las filas de datos se insertarán aquí con JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+    <!-- Añadimos la nueva librería para ventanas flotantes -->
+    <script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
